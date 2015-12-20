@@ -64,3 +64,15 @@ Following are the entities of library management system
 * no
 * books
 * self
+
+## Relational Table
+
+* USER (Teacher, Student, Librarian)
+* USER_TYPE
+* RESOURCE (Book, CD)
+* RESOURCE_TYPE
+* SELF
+* RACK
+* SELF_RACK_MAP
+* USER_RESOURCE_MAP
+* RACK_RESOURCE_MAP
