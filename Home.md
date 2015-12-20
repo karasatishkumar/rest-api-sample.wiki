@@ -65,6 +65,15 @@ Following are the entities of library management system
 * books
 * self
 
+### Address
+* id
+* addressLine1
+* addressLine2
+* addressLine3
+* state
+* country
+* zip
+
 ## Relational Table
 
 * USER (Teacher, Student, Librarian)
@@ -76,3 +85,4 @@ Following are the entities of library management system
 * SELF_RACK_MAP
 * USER_RESOURCE_MAP
 * RACK_RESOURCE_MAP
+* ADDRESS
