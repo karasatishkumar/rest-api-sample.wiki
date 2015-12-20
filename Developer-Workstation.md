@@ -17,12 +17,14 @@ We are assuming you have your `github.com` account created and your email id had
 
 Following commands to setup your identity in your local repository
 
-`$ git config --global user.name "John Doe"`
-
-`$ git config --global user.email "johndoe@example.com"`
+```phython
+    $ git config --global user.name "John Doe"
+    $ git config --global user.email "johndoe@example.com"
+```
 
 Verify your identity with the following commands 
 
-`$ git config --global user.name`
-
-`$ git config --global user.email`
+```python
+    $ git config --global user.name
+    $ git config --global user.email
+```
