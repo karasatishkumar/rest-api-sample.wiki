@@ -2,12 +2,12 @@
 
 You need the following packages to be installed in windows:
 
-[Java 7](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html)
-[Tomcat 7](https://tomcat.apache.org/download-70.cgi)
-[Maven 3.0.5](https://maven.apache.org/download.cgi)
-[Git 2.6.4](https://git-scm.com/)
-[MySql 5.5.47](https://dev.mysql.com/downloads/mysql/5.5.html)
-Eclipse/ STS
+1. [Java 7](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html)
+2. [Tomcat 7](https://tomcat.apache.org/download-70.cgi)
+3. [Maven 3.0.5](https://maven.apache.org/download.cgi)
+4. [Git 2.6.4](https://git-scm.com/)
+5. [MySql 5.5.47](https://dev.mysql.com/downloads/mysql/5.5.html)
+6. Eclipse/ STS
 
 Linux, Ubuntu and Mac need the above packages from respective distributions.
 
