@@ -11,3 +11,56 @@ Following are the entities of library management system
 7. Rack
 8. Address
 
+### Student
+* id
+* roleNo
+* firstName
+* lastName
+* address
+* books
+* cds
+
+### Teacher
+* id
+* roleNo
+* firstName
+* lastName
+* address
+* books
+* cds
+
+### Librarian
+* id
+* roleNo
+* firstName
+* lastName
+* address
+* books
+* cds
+
+### Book
+* id
+* name
+* author
+* publication
+* year
+* owner
+
+### Cd
+* id
+* name
+* author
+* publication
+* year
+* owner
+
+### Self
+* id
+* location
+* racks
+
+### Rack
+* id
+* no
+* books
+* self
