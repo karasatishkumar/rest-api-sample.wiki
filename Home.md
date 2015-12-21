@@ -7,7 +7,7 @@ Following are the entities of library management system
 3. Librarian 
 4. Book
 5. cd
-6. Self
+6. Shelf
 7. Rack
 8. Address
 
@@ -54,7 +54,7 @@ Following are the entities of library management system
 * year
 * owner
 
-### Self
+### Shelf
 * id
 * location
 * racks
@@ -63,7 +63,7 @@ Following are the entities of library management system
 * id
 * no
 * books
-* self
+* shelf
 
 ### Address
 * id
@@ -80,9 +80,9 @@ Following are the entities of library management system
 * USER_TYPE
 * RESOURCE (Book, CD)
 * RESOURCE_TYPE
-* SELF
+* SHELF
 * RACK
-* SELF_RACK_MAP
+* SHELF_RACK_MAP
 * USER_RESOURCE_MAP
 * RACK_RESOURCE_MAP
 * ADDRESS
